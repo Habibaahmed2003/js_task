@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Task</title>
+</head>
+<body>
+  <button id="btn1">Click Me</button>
+  <button id="btn2">Change Background</button>
+
+  <script>
+    document.getElementById("btn1").addEventListener("click", function () {
+      console.log("Button clicked!");
+      setTimeout(function () {
+        alert("Welcome");
+      }, 2000);
+    });
+
+    setInterval(function () {
+      console.log("Hello");
+    }, 1000);
+
+    document.getElementById("btn2").addEventListener("click", function () {
+      document.body.style.backgroundColor =
+        "#" + Math.floor(Math.random() * 16777215).toString(16);
+    });
+  </script>
+</body>
+</html>
